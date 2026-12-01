@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Majo & Marvin</title>
+<meta property="og:title" content="Majo & Marvin">
+<!--<meta property="og:image" content="https://bmgguest.com/alejandrayjersson2/_assets/images/e4e53754527c4b39de83f873986c7fc1.jpg">-->
+<!-- TIPOGRAFÍAS (Google Fonts): Cormorant Garamond = texto normal, Pinyon Script = letra cursiva (títulos), Cinzel = mayúsculas -->
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Pinyon+Script&family=Cinzel:wght@400&display=swap" rel="stylesheet">
+<!-- Ícono de la pestaña del navegador -->
+<link rel="icon" href="./img/Logo.png" type="image/png">
+<!-- Archivo de estilos (colores, tamaños, diseño) -->
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<!-- Contenedor general de toda la invitación (se cierra al final, antes del script) -->
+<div class="page">
+  
+  <!-- PORTADA 
+  <header class="hero">
+    <h1>Majo<br>&amp; Marvin</h1>
+    <div class="meta"><span>est.</span><span>2027</span></div>
+  </header>-->
+
+  <!-- ============================================================
+       SECCIÓN 1 · SOBRE (portada animada)
+       Nombres + fecha, y un sobre del que salen 2 fotos al cargar la página.
+       Estilos: bloque "SOBRE" al final de styles.css
+       ============================================================ -->
+  <section class="s-intro">
+  <div class="wrap">
+    <!-- Nombres de los novios (título en letra cursiva) -->
+    <h1 class="script">Majo &amp; Marvin</h1>
+    <!-- Fecha debajo de los nombres -->
+    <p class="date-line">16 de abril, 2027</p>
+
+    <!-- SOBRE: cada capa es un div. Orden = de atrás hacia adelante -->
+    <div class="envelope" aria-hidden="true">
+      <!-- Solapa triangular de arriba (gris claro) -->
+      <div class="env-flap"></div>
+      <!-- Fondo interior del sobre (gris) -->
+      <div class="env-back"></div>
+      <!-- FOTO 1 (polaroid izquierda) · cambia la foto en src="./img/..." · sale primero -->
+      <div class="polaroid p1"><img src="./img/p7.jpeg" alt=""></div>
+      <!-- FOTO 2 (polaroid derecha) · cambia la foto en src="./img/..." · sale después -->
+      <div class="polaroid p2"><img src="./img/p1.jpeg" alt=""></div>
+      <!-- Frente del sobre (crema) con corte en V; tapa la parte baja de las fotos -->
+      <div class="env-front"></div>
+      <!-- Líneas decorativas del doblez del sobre -->
+      <svg class="env-lines" viewBox="0 0 100 100" preserveAspectRatio="none"><path d="M0 100L50 58M100 100L50 58" /></svg>
+      <!-- Sello de cera con las iniciales (cambia M&M por tus iniciales) -->
+      <div class="seal"><span>M<i>&amp;</i>M</span></div>
+    </div>
+
+  
+  </div>
+</section>
+
+
+<selection>
+  <div class="hero">
+   <!-- <img src="./img/p1.jpeg" alt="Foto inicial"> -->
+  </div>
+</selection>
+
+
+
+
+
+<!-- ============================================================
+     SECCIÓN 2 · INVITACIÓN / FECHA
+     Texto de bendición, foto en arco, fecha, versículo, 3 fotos y mensaje final.
+     ============================================================ -->
+  <section>
+    <!-- Caja con el texto de bendición (usa el mismo estilo .verse del versículo) -->
+    <div class="verse">
+    <p>Con la bendición de Dios y de nuestros padres, tenemos el honor de invitarles a ser testigos de nuestra unión y a celebrar con nosotros el inicio de este nuevo capítulo.</p>
+    </div>
+    <!-- FOTO GRANDE EN ARCO (foto principal de la pareja) -->
+    <div class="arch" style="margin-top:40px">
+      <img src="./img/yo.JPEG" alt="Majo y Marvin">
+    </div>
+
+    <!-- FECHA grande: día / mes / año (d = día, m = mes, y = año) -->
+    <div class="date"><font color="#f5eaec"><span class="d">16</span><span class="m">abr</span><span class="y">27</span></font></div>
+
+    <!-- VERSÍCULO bíblico en caja de color -->
+    <div class="verse">
+      <p>“Que el amor sea siempre el vínculo perfecto que mantenga unidas nuestras vidas, y que el hogar que hoy comenzamos esté guiado por la fe, la presencia de Dios y el compromiso de servirle juntos.”</p>
+      <small>Josué 24:15 y Colosenses 3:14</small>
+    </div>
+
+    <!-- TRÍO DE FOTOS en arco (3 fotos pequeñas en fila) -->
+    <div class="trio" >
+      <div><img aling="center" src="./img/p2.jpeg" alt=""></div>
+      <div><img src="./img/p3.jpeg" alt=""></div>
+      <div><img src="./img/p4.jpeg" alt=""></div>
+    </div>
+
+    <!-- Mensaje final de la sección -->
+    <font color="#f5eaec"><p>Dios permitió que nuestros caminos se encontraran y que nuestro amor se convirtiera en la promesa de compartir una vida juntos.</p>
+  </font>
+    </section>
+
+<!-- ============================================================
+     SECCIÓN 3 · MISA Y RECEPCIÓN
+     Tarjeta con lugar, hora y botón a Waze de cada evento.
+     ============================================================ -->
+  <section>
+    <div class="card">
+      <!-- MISA (cambia el link de Waze en href) -->
+      <div class="place">
+        <h2>Misa</h2>
+        <p class="caps name">Santuario San<br>Francisco el Grande</p>
+        <p class="time">Antigua Guatemala</p>
+        <p class="time">3:00 p.m.</p>
+        <a class="btn" href="https://waze.com/ul/h9fx6z3kwk" target="_blank" rel="noopener">Ver ubicación</a>
+      </div>
+
+      <!-- RECEPCIÓN (cambia el link de Waze en href) -->
+      <div class="place">
+        <h2>Recepción</h2>
+        <p class="caps name">Jardines La Meseta</p>
+        <p class="time">San Lucas</p>
+        <a class="btn" href="https://waze.com/ul/h9fxe106w4" target="_blank" rel="noopener">Ver ubicación</a>
+      </div>
+    </div>
+  </section>
+
+<!-- ============================================================
+     SECCIÓN 4 · TIMELINE + CUENTA REGRESIVA + 2 FOTOS
+     La cuenta regresiva la mueve script.js (usa los ids d, h, m, s).
+     ============================================================ -->
+  <section class="timeline">
+    <div class="card">
+      <!-- Horario del día: cada línea = una hora + una actividad -->
+      <h2>Timeline</h2>
+
+      <div class="tl"><p class="time">3:00 p.m.</p><p class="caps">ceremonia</p></div>
+      <div class="tl"><p class="time">6:00 p.m.</p><p class="caps">cóctel</p></div>
+      <div class="tl"><p class="time">6:45 p.m.</p><p class="caps">cena</p></div>
+      <div class="tl"><p class="time">7:30 p.m.</p><p class="caps">fiesta</p></div>
+      <div class="tl"><p class="time">12:00 a.m.</p><p class="caps">fin del evento</p></div>
+
+      <!-- Puntito separador -->
+      <div class="dot"></div>
+
+      <!-- CUENTA REGRESIVA (los números los llena script.js; no cambies los id) -->
+      <div class="count" id="countdown">
+        <div><b id="d">0</b><span>Días</span></div>
+        <div><b id="h">0</b><span>Horas</span></div>
+        <div><b id="m">0</b><span>Minutos</span></div>
+        <div><b id="s">0</b><span>Segundos</span></div>
+      </div>
+    </div>
+
+    <!-- FOTO con la parte de arriba en arco -->
+    <div class="photo arch-top" style="background-image:url('./img/p5.jpeg')"></div>
+    <!-- FOTO rectangular -->
+    <div class="photo" style="background-image:url('./img/p6.jpeg')"></div>
+  </section>
+
+<!-- ============================================================
+     SECCIÓN 5 · DRESS CODE Y REGALOS
+     Dos tarjetas: código de vestimenta y mesas de regalos.
+     ============================================================ -->
+  <section>
+    <!-- Tarjeta DRESS CODE -->
+    <div class="card dress">
+      <h2 class="caps" style="font-family:var(--caps);font-size:2rem;color:var(--blue)">dress code</h2>
+      <p><b>Mujeres:</b> Vestido largo</p>
+      <p><b>Hombre:</b> Formales</p>
+      <p class="note" style="color:var(--navy)">Agradecemos evitar los colores<br>rojo, azul marino, y blanco.</p>
+    </div>
+
+    <!-- Tarjeta REGALOS (cambia los links de cada tienda en href) -->
+    <div class="card" style="margin-top:28px">
+      <h2>Regalos</h2>
+      <p class="caps" style="font-size:1.8rem;margin-bottom:12px">mesa de</p>
+      <p>Su presencia es el mejor regalo, pero si desean contribuir con el inicio de nuestro nuevo hogar, pueden hacerlo a través de:</p>
+
+      <p class="caps" style="margin-top:28px;font-size:1.4rem">bodas cemaco</p>
+      <a class="btn" href="https://www.cemaco.com/list/castilloperezalvarezramirez" target="_blank" rel="noopener">Ver listado</a>
+
+      <p class="caps" style="margin-top:28px;font-size:1.4rem">bodas siman</p>
+      <a class="btn" href="https://simangiftregistry.web.app/table/20010832" target="_blank" rel="noopener">Ver listado</a>
+    </div>
+  </section>
+
+<!-- ============================================================
+     SECCIÓN 6 · INVITACIÓN PERSONAL
+     Cuántas personas invitas + mensaje + foto en arco.
+     ============================================================ -->
+  <section>
+    <!-- Tarjeta con número de personas y mensaje -->
+    <div class="card invite">
+      <h2>Invitación para</h2>
+      <p class="caps">2 personas</p>
+      <div class="dot"></div>
+      <p>Esta vez los peques se quedan con alguien que los quiera mucho, por qué sus papás tienen una misión<br>¡celebrar con nosotros!</p>
+    </div>
+    <!-- FOTO EN ARCO (cierre de la sección) -->
+    <div class="arch" style="margin-top:32px">
+      <img src="./img/p7.jpeg" alt="">
+    </div>
+  </section>
+
+<!-- ============================================================
+     SECCIÓN 7 · CONFIRMACIÓN DE ASISTENCIA
+     Botón que abre el formulario de Google (cambia el link en href).
+     ============================================================ -->
+  <section>
+    <font color="#f5eaec"><p  style="font-family:var(--caps);font-size:2.4rem">confirma</p>
+    <p>tu asistencia</p></font>
+    <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSfwNsOAPbdNLTWtTO_nwkeF_owZE0gRVGIAIkd8MhxYZfZJnQ/viewform?usp=pp_url" target="_blank" rel="noopener">Confirmar</a>
+  </section>
+
+<!-- ============================================================
+     PIE DE PÁGINA · créditos
+     ============================================================ -->
+  <footer><font color="#f5eaec">
+    <p class="logo">Created by: <i>my Be</i> <b>DC</b></p>
+    <p>David Calderón</p></font>
+  </footer>
+</div>
+
+<!-- JAVASCRIPT: cuenta regresiva (archivo script.js) -->
+<script src="script.js"></script>
+</body>
+</html>

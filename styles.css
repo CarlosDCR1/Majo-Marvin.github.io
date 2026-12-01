@@ -1,0 +1,212 @@
+/* ============================================================
+   VARIABLES: COLORES, TIPOGRAFÍAS Y ANCHO
+   Cambia aquí los colores de toda la invitación.
+   --navy = texto/títulos · --blue = botones y cajas · --beige = fondo de la página
+   --cream = texto claro sobre cajas · --paper = tarjetas · --w = ancho del contenido
+   ============================================================ */
+:root {
+  --navy: #4a141c;
+  --blue: #5a1823;
+  --beige: #4a141c;
+  --cream: #f5f4ef;
+  --paper: #fffef9;
+  --base: "Cormorant Garamond", Georgia, serif;
+  --script: "Pinyon Script", cursive;
+  --caps: "Cinzel", serif;
+  --w: 560px;
+
+  --img: "https://bmgguest.com/alejandrayjersson2/_assets/media/";
+}
+/* ---------- BASE: reglas generales de toda la página ---------- */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: var(--beige); color: var(--navy); font-family: var(--base); font-weight: 400; line-height: 1.5; }
+img { max-width: 100%; display: block; }
+a { color: inherit; }
+
+/* Contenedor general */
+.page { width: 100%; }
+/* SECCIONES: cada <section> es una franja a todo el ancho; el contenido queda centrado */
+section { position: relative; padding: 64px max(24px, calc((100% - var(--w)) / 2)); text-align: center; background: var(--beige) var(--tex) center / cover; }
+/* TARJETA: caja blanca semitransparente (Misa, Timeline, Dress code, Regalos, Invitación) */
+.card { background: rgba(255,254,249,.8); padding: 40px 24px; }
+
+/* TÍTULOS (letra cursiva) y textos */
+h1, h2 { font-family: var(--script); font-weight: 400; color: var(--navy); }
+h1 { font-size: clamp(3.5rem, 15vw, 5.5rem); line-height: 1.05; }
+h2 { font-size: clamp(2.6rem, 11vw, 4rem); margin-bottom: 18px; }
+.caps { font-family: var(--caps); text-transform: uppercase; letter-spacing: .16em; }
+.time { font-style: italic; font-weight: 300; letter-spacing: .2em; font-size: 1.3rem; }
+p { font-size: 1.25rem; font-weight: 300; }
+/* Puntito separador */
+.dot { width: 6px; height: 6px; border-radius: 50%; background: var(--navy2); margin: 22px auto; }
+
+/* BOTÓN (Ver ubicación, Ver listado, Confirmar) */
+.btn { display: inline-block; background: var(--blue); color: var(--cream); text-transform: uppercase; text-decoration: none; padding: 14px 32px; font-weight: 300; font-size: 1.05rem; margin-top: 18px; }
+
+/* ---------- PORTADA con foto (NO SE USA ahora: está comentada en el HTML; la reemplaza el sobre) ---------- */
+.hero { padding: 0 max(24px, calc((100% - var(--w)) / 2)); min-height: 100svh; display: flex; flex-direction: column; justify-content: center; align-items: center; color: #fff;
+        background: linear-gradient(rgba(0,0,0,.25), rgba(0,0,0,.25)), url("./img/p5.jpeg") center / cover; }
+.hero h1 { color: #fff; }
+.hero .meta { display: flex; justify-content: space-between; width: 100%; max-width: 420px; margin-top: 40px; letter-spacing: .17em; text-transform: uppercase; font-weight: 300; font-size: 1.6rem; }
+
+/* ---------- FOTO EN ARCO (Sección 2 y Sección 6) ---------- */
+.arch { width: 78%; max-width: 380px; aspect-ratio: 256 / 329; margin: 0 auto 36px; border-radius: 50% 50% 0 0 / 38% 38% 0 0;
+        overflow: hidden; border: 3px solid var(--blue); outline: 1px solid var(--blue); outline-offset: 8px; }
+.arch img { width: 100%; height: 100%; object-fit: cover; }
+
+/* ---------- FECHA GRANDE (Sección 2) ---------- */
+.date { display: flex; justify-content: center; align-items: baseline; gap: 18px; font-family: var(--caps); color: var(--navy); }
+.date .d, .date .y { font-size: 2.6rem; letter-spacing: .15em; }
+.date .m { font-size: 4.4rem; letter-spacing: .15em; }
+
+/* ---------- CAJA DE TEXTO / VERSÍCULO (Sección 2) ---------- */
+.verse { max-width: 640px; margin-left: auto; margin-right: auto; background: var(--blue); color: var(--cream); font-style: italic; padding: 32px 24px; margin-top: 36px; }
+.verse p { font-size: 1.2rem; font-weight: 400; }
+.verse small { display: block; margin-top: 12px; font-size: 1.1rem; }
+
+/* ---------- TRÍO DE FOTOS en arco (Sección 2) ---------- */
+.trio {align-items: center;  margin-left: auto; margin-right: auto; display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 36px 0; }
+.trio div { align-items: center;aspect-ratio: 52 / 78; border-radius: 70% 50% 0 0 / 22% 22% 0 0; overflow: hidden; }
+.trio img { align-items: center; width: 100%; height: 100%; object-fit: cover; }
+
+/* ---------- MISA Y RECEPCIÓN (Sección 3) ---------- */
+.place { margin: 28px 0 40px; }
+.place h2 { margin-bottom: 8px; }
+.place .name { font-size: 1.4rem; margin: 10px 0; }
+
+/* ---------- CUENTA REGRESIVA: números y etiquetas (Sección 4) ---------- */
+.count { display: flex; justify-content: center; gap: 14px; margin: 24px 0 8px; }
+.count div { min-width: 62px; }
+.count b { display: block; font-size: 2.6rem; font-weight: 400; color: var(--navy); font-family: var(--caps); }
+.count span { font-size: 1rem; color: var(--navy); }
+
+/* ---------- TIMELINE y FOTOS (Sección 4) ---------- */
+/* .tl = cada hora del horario · .photo = fotos grandes · .arch-top = foto con arco arriba */
+.timeline h2 { font-size: clamp(3rem, 14vw, 5rem); }
+.tl { margin: 10px 0; }
+.tl .time { margin-bottom: 4px; }
+.tl .caps { font-size: 1.5rem; margin-bottom: 26px; }
+.photo { width: 100%; max-width: 640px; margin-left: auto; margin-right: auto; aspect-ratio: 851 / 566; background-size: cover; background-position: center; margin-top: 16px; margin-bottom: 16px; }
+.photo.arch-top { border-radius: 50% 50% 0 0 / 40% 40% 0 0; }
+
+/* ---------- DRESS CODE (Sección 5) ---------- */
+.dress { color: var(--blue); }
+.dress p b { font-weight: 500; font-style: italic; }
+.dress .note { margin-top: 18px; font-weight: 400; }
+
+/* ---------- INVITACIÓN PERSONAL (Sección 6) ---------- */
+.invite { margin: 20px 0; }
+.invite .caps { font-size: 2.2rem; margin: 6px 0 18px; }
+
+/* ---------- PIE DE PÁGINA (créditos) ---------- */
+footer { padding: 36px 20px; text-align: center; }
+footer .logo { font-size: 1.4rem; }
+footer .logo i { font-family: var(--script); font-size: 2.2rem; font-style: normal; }
+
+
+
+
+
+
+
+
+
+
+
+/* ============================================================
+   RESPONSIVE: ajustes para tablet, escritorio y celulares pequeños
+   (768px+ = tablet · 1200px+ = computadora · hasta 360px = celular chico)
+   ============================================================ */
+@media (min-width: 768px) {
+  :root { --w: 760px; }
+  section { padding-top: 96px; padding-bottom: 96px; }
+  p { font-size: 1.5rem; }
+  .time { font-size: 1.6rem; }
+  .card { padding: 56px 48px; }
+  .hero .meta { max-width: 560px; font-size: 2rem; }
+  .date .d, .date .y { font-size: 3.4rem; }
+  .date .m { font-size: 5.6rem; }
+  .verse p { font-size: 1.5rem; }
+  .trio { gap: 16px; }
+  .count b { font-size: 3.4rem; }
+  .btn { font-size: 1.2rem; padding: 16px 40px; }
+}
+@media (min-width: 1200px) {
+  :root { --w: 1000px; }
+  h1 { font-size: 8rem; }
+  h2 { font-size: 5rem; }
+}
+@media (max-width: 360px) {
+  .date .m { font-size: 3.4rem; }
+  .date .d, .date .y { font-size: 2rem; }
+  .count { gap: 6px; }
+  .count div { min-width: 54px; }
+}
+
+/* Ajuste extra de la foto en arco (sobrescribe la regla de arriba) */
+.arch { width: 78%; max-width: 380px; }
+.arch img { object-position: center top; }
+
+
+/* ============================================================
+   SOBRE · SECCIÓN 1 (todo lo que sigue es del sobre animado)
+   Incluye: fondo, sello, sobre, polaroids y animación
+   ============================================================ */
+:root {
+ /* --burg: #4a141c;*/
+  --serif: "Cormorant Garamond", Georgia, serif;
+  --noise: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .08 0'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+img, svg { display: block; max-width: 100%; }
+.wrap { width: 100%; max-width: 520px; margin: 0 auto; padding: 0 24px; }
+.script { font-family: var(--script); font-weight: 400; }
+
+/* Sección 1: fondo y textos de la portada del sobre */
+.s-intro { background: var(--burg) var(--noise); color: var(--paper); text-align: center; padding: 56px 0 44px; min-height: 100svh; display: flex; align-items: center; }
+.s-intro h1 { font-size: clamp(2.9rem, 12vw, 4.4rem); line-height: 1.1; color: var(--paper); }
+.date-line { font-family: var(--serif); font-size: clamp(1.1rem, 4.6vw, 1.6rem); text-transform: uppercase; letter-spacing: .06em; margin-top: 4px; }
+.hint { font-size: .78rem; letter-spacing: .08em; text-transform: uppercase; margin-top: 34px; opacity: .85; }
+
+/* SELLO DE CERA (círculo vino con las iniciales) */
+.seal { position: absolute; width: 17%; aspect-ratio: 1; border-radius: 50% 47% 52% 48% / 49% 52% 47% 51%; display: grid; place-items: center; z-index: 5;
+        background: radial-gradient(circle at 35% 30%, #a02a3a 0%, #7a1626 45%, #5a0f1c 100%);
+        box-shadow: 0 6px 14px rgba(0,0,0,.45), inset 0 2px 3px rgba(255,255,255,.18), inset 0 -3px 5px rgba(0,0,0,.35); }
+.seal::before { content: ""; position: absolute; inset: 11%; border-radius: 50%; border: 1.5px solid rgba(0,0,0,.22); box-shadow: 0 1px 0 rgba(255,255,255,.12); }
+.seal span { font-family: var(--script); color: #5a0f1c; text-shadow: 0 1px 0 rgba(255,255,255,.22), 0 -1px 1px rgba(0,0,0,.45); font-size: clamp(1.1rem, 5vw, 1.8rem); line-height: 1; }
+.seal span i { font-style: normal; font-size: .7em; }
+
+/* SOBRE: caja contenedora y sus capas (solapa, fondo, frente, líneas) y posición del sello */
+.envelope { position: relative; width: min(100%, 440px); aspect-ratio: 1 / .95; margin: 38px auto 0; filter: drop-shadow(0 18px 24px rgba(0,0,0,.35)); }
+.env-flap { position: absolute; left: 3%; right: 3%; top: 0; height: 40%; background: #d6d2cc; clip-path: polygon(0 100%, 50% 0, 100% 100%); border-radius: 6px 6px 0 0; }
+.env-back { position: absolute; left: 3%; right: 3%; top: 31%; bottom: 3%; background: #bdb8b1; }
+.env-front { position: absolute; left: 3%; right: 3%; top: 31%; bottom: 3%; z-index: 4;
+             background: #efe6d6 var(--noise); clip-path: polygon(0 4%, 50% 52%, 100% 4%, 100% 100%, 0 100%); }
+.env-lines { position: absolute; left: 3%; right: 3%; top: 31%; bottom: 3%; width: 94%; height: 66%; z-index: 4; fill: none; stroke: rgba(120,100,70,.28); stroke-width: .5; pointer-events: none; }
+.envelope .seal { left: 50%; top: 64%; width: 25%; transform: translate(-50%, -50%); }
+
+/* FOTOS POLAROID DEL SOBRE: tamaño, posición (.p1 izquierda, .p2 derecha) y animación de salida
+   - animation-delay = cuánto tarda en salir cada foto (.9s la 1, 1.5s la 2)
+   - top = qué tan arriba queda al terminar */
+.polaroid { position: absolute; width: 42%; aspect-ratio: .86; background: #fff; padding: 4.5% 4.5% 17%; box-shadow: 0 4px 12px rgba(0,0,0,.28); z-index: 2;
+            animation: pop-out 1.6s cubic-bezier(.22,.8,.3,1) both; }
+.polaroid img { width: 100%; height: 100%; object-fit: cover; }
+.p1 { --r: -5deg; left: 8%;  top: 1%; transform: rotate(var(--r)); animation-delay: .9s; }
+.p2 { --r: 7deg;  left: 47%; top: 10%; transform: rotate(var(--r)); z-index: 3; animation-delay: 1.5s; }
+
+/* ANIMACIÓN "pop-out": la foto sube desde dentro del sobre, rebota un poco y se acomoda */
+@keyframes pop-out {
+  0%   { opacity: 0; transform: translateY(55%) rotate(0deg) scale(.92); }
+  22%  { opacity: 1; }
+  68%  { transform: translateY(-7%) rotate(calc(var(--r) * 1.35)) scale(1.03); }
+  100% { opacity: 1; transform: translateY(0) rotate(var(--r)) scale(1); }
+}
+/* Sin animación para personas que la tienen desactivada en su dispositivo */
+@media (prefers-reduced-motion: reduce) { .polaroid { animation: none; } }
+
+/* Sobre: tamaño en tablet / escritorio */
+@media (min-width: 768px) {
+  .s-intro { padding: 70px 0; }
+  .wrap { max-width: 640px; }
+  .envelope { width: 520px; }
+}
