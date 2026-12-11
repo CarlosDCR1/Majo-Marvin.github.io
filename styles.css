@@ -45,7 +45,7 @@ p { font-size: 1.25rem; font-weight: 300; }
 
 /* ---------- PORTADA con foto (NO SE USA ahora: está comentada en el HTML; la reemplaza el sobre) ---------- */
 .hero { padding: 0 max(24px, calc((100% - var(--w)) / 2)); min-height: 100svh; display: flex; flex-direction: column; justify-content: center; align-items: center; color: #fff;
-        background: linear-gradient(rgba(0,0,0,.25), rgba(0,0,0,.25)), url("./img/p5.jpeg") center / cover; }
+        background: linear-gradient(rgba(0,0,0,.25), rgba(0,0,0,.25)), url("./img/Sesión-237.jpg") center / cover; }
 .hero h1 { color: #fff; }
 .hero .meta { display: flex; justify-content: space-between; width: 100%; max-width: 420px; margin-top: 40px; letter-spacing: .17em; text-transform: uppercase; font-weight: 300; font-size: 1.6rem; }
 
