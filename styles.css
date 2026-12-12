@@ -7,6 +7,7 @@
 :root {
   --navy: #4a141c;
   --blue: #5a1823;
+  --red: #f5f4ef;
   --beige: #4a141c;
   --cream: #f5f4ef;
   --paper: #fffef9;
@@ -51,8 +52,12 @@ p { font-size: 1.25rem; font-weight: 300; }
 
 /* ---------- FOTO EN ARCO (Sección 2 y Sección 6) ---------- */
 .arch { width: 78%; max-width: 380px; aspect-ratio: 256 / 329; margin: 0 auto 36px; border-radius: 50% 50% 0 0 / 38% 38% 0 0;
-        overflow: hidden; border: 3px solid var(--blue); outline: 1px solid var(--blue); outline-offset: 8px; }
+        overflow: hidden; border: 3px solid var(--cream); outline: 1px solid var(--cream); outline-offset: 8px; }
 .arch img { width: 100%; height: 100%; object-fit: cover; }
+
+.arch2 { width: 78%; max-width: 380px; aspect-ratio: 256 / 329; margin: 0 auto 36px; border-radius: 50% 50% 0 0 / 38% 38% 0 0;
+        overflow: hidden; border: 3px solid var(--cream); outline: 1px solid var(--cream); outline-offset: 8px; }
+.arch2 img { width: 100%; height: 100%; object-fit: cover; }
 
 /* ---------- FECHA GRANDE (Sección 2) ---------- */
 .date { display: flex; justify-content: center; align-items: baseline; gap: 18px; font-family: var(--caps); color: var(--navy); }
@@ -60,7 +65,7 @@ p { font-size: 1.25rem; font-weight: 300; }
 .date .m { font-size: 4.4rem; letter-spacing: .15em; }
 
 /* ---------- CAJA DE TEXTO / VERSÍCULO (Sección 2) ---------- */
-.verse { max-width: 640px; margin-left: auto; margin-right: auto; background: var(--blue); color: var(--cream); font-style: italic; padding: 32px 24px; margin-top: 36px; }
+.verse { max-width: 640px; margin-left: auto; margin-right: auto; background: var(--cream); color: var(--blue); font-style: italic; padding: 32px 24px; margin-top: 36px; }
 .verse p { font-size: 1.2rem; font-weight: 400; }
 .verse small { display: block; margin-top: 12px; font-size: 1.1rem; }
 
