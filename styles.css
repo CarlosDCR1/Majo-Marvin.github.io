@@ -45,10 +45,20 @@ p { font-size: 1.25rem; font-weight: 300; }
 .btn { display: inline-block; background: var(--blue); color: var(--cream); text-transform: uppercase; text-decoration: none; padding: 14px 32px; font-weight: 300; font-size: 1.05rem; margin-top: 18px; }
 
 /* ---------- PORTADA con foto ---------- */
+.hero { position: relative; width: 100%; }
+.hero img { width: 100%; height: auto; display: block; }
+.hero::after { content: ""; position: absolute; inset: 0; background: rgba(0,0,0,.25); }
+.hero h1 { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); z-index: 1; color: #fff; }
+.hero .meta { display: flex; justify-content: space-between; width: 100%; max-width: 420px; margin-top: 40px; letter-spacing: .17em; text-transform: uppercase; font-weight: 300; font-size: 1.6rem; }
+
+
+/*
 .hero { padding: 0 max(26px, calc((100% - var(--w)) / 2)); min-height: 100svh; display: flex; flex-direction: column; justify-content: center; align-items: center; color: #fff;
         background: linear-gradient(rgba(0,0,0,.25), rgba(0,0,0,.25)), url("./img/Sesión-237.jpg") center / cover; }
 .hero h1 { color: #fff; }
 .hero .meta { display: flex; justify-content: space-between; width: 100%; max-width: 420px; margin-top: 40px; letter-spacing: .17em; text-transform: uppercase; font-weight: 300; font-size: 1.6rem; }
+*/
+
 
 /* ---------- FOTO EN ARCO (Sección 2 y Sección 6) ---------- */
 .arch { width: 78%; max-width: 380px; aspect-ratio: 256 / 329; margin: 0 auto 36px; border-radius: 50% 50% 0 0 / 38% 38% 0 0;
@@ -147,6 +157,14 @@ footer .logo i { font-family: var(--script); font-size: 2.2rem; font-style: norm
   .count { gap: 6px; }
   .count div { min-width: 54px; }
 }
+@media (min-width: 768px) {
+  .hero { min-height: 0; aspect-ratio: 3 / 2; }   /* cambia 3 / 2 por la proporción de tu foto */
+}
+/* Solo computadora: sube las letras M + M */
+@media (min-width: 768px) {
+  .hero h1 { top: 30%; }
+}
+
 
 /* Ajuste extra de la foto en arco (sobrescribe la regla de arriba) */
 .arch { width: 78%; max-width: 380px; }
@@ -215,3 +233,18 @@ img, svg { display: block; max-width: 100%; }
   .wrap { max-width: 640px; }
   .envelope { width: 520px; }
 }
+
+
+
+
+
+/* ============================================================
+   ARREGLOS RESPONSIVE
+   ============================================================ */
+/* Seguro: nada puede ensanchar la página */
+html, body { overflow-x: hidden; max-width: 100%; }
+
+/* Textos largos en MAYÚSCULAS: se ajustan al ancho de la tarjeta */
+.caps { overflow-wrap: anywhere; }
+.invite .caps { font-size: clamp(1.15rem, 5.2vw, 1.9rem); line-height: 1.4; }
+/*.invite h3 { font-family: var(--script); font-weight: 400; font-size: clamp(1.9rem, 8vw, 2.8rem); line-height: 1.25; color: var(--navy); }*/
