@@ -91,7 +91,7 @@ p { font-size: 1.25rem; font-weight: 300; }
 .tl { margin: 10px 0; }
 .tl .time { margin-bottom: 4px; }
 .tl .caps { font-size: 1.5rem; margin-bottom: 26px; }
-.photo { width: 100%; max-width: 640px; margin-left: auto; margin-right: auto; aspect-ratio: 851 / 566; background-size: cover; background-position: center; margin-top: 16px; margin-bottom: 16px; }
+.photo { width: 100%; max-width: 640px; margin-left: auto; margin-right: auto; aspect-ratio: 566 / 566; background-size: cover; background-position: center; margin-top: 16px; margin-bottom: 16px; }
 .photo.arch-top { border-radius: 50% 50% 0 0 / 40% 40% 0 0; }
 
 /* ---------- DRESS CODE (Sección 5) ---------- */
