@@ -75,7 +75,7 @@ p { font-size: 1.25rem; font-weight: 300; }
 .date .m { font-size: 4.4rem; letter-spacing: .15em; }
 
 /* ---------- CAJA DE TEXTO / VERSÍCULO (Sección 2) ---------- */
-.verse { max-width: 640px; margin-left: auto; margin-right: auto; background: var(--cream); color: var(--blue); font-style: italic; padding: 32px 24px; margin-top: 36px; }
+.verse { max-width: 640px; margin-left: auto; margin-right: auto; background: rgba(255,254,249,.8) ; font-style: italic; padding: 32px 24px; margin-top: 36px; }
 .verse p { font-size: 1.2rem; font-weight: 400; }
 .verse small { display: block; margin-top: 12px; font-size: 1.1rem; }
 
