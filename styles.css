@@ -20,7 +20,7 @@
 }
 /* ---------- BASE: reglas generales de toda la página ---------- */
 * { box-sizing: border-box; margin: 0; padding: 0; }
-body { background: var(--beige); color: var(--navy); font-family: var(--base); font-weight: 400; line-height: 1.5; }
+body { background: var(--beige); color: var(--navy); font-family: var(--base); font-weight: 400; line-height: 1.5; font-variant-emoji: text;}
 img { max-width: 100%; display: block; }
 a { color: inherit; }
 
@@ -120,7 +120,11 @@ footer .logo i { font-family: var(--script); font-size: 2.2rem; font-style: norm
 
 
 
-
+/* Círculos de colores del dress code */
+.colores { display: flex; justify-content: center; gap: 28px; margin-top: 18px; }
+.colores > div { display: flex; flex-direction: column; align-items: center; gap: 8px; }
+.color-dot { width: 44px; height: 44px; border-radius: 50%; border: 2px solid var(--navy); }
+.color-name { font-size: 1.1rem; }
 
 
 
